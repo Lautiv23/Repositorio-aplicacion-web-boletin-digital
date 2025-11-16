@@ -1,0 +1,98 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4; /* Fondo claro */
+}
+.logo-area {
+    margin-bottom: 25px; /* Espacio debajo del logo */
+}
+
+.login-logo {
+    height: 80px; /* Tamaño más grande para el logo en el login */
+    width: auto;
+    display: block; /* Para centrarlo con margin auto */
+    margin: 0 auto; /* Centrar la imagen */
+    border-radius: 50%;
+}
+.login-container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 350px; /* Un poco más compacto */
+    text-align: center;
+}
+
+.login-title {
+    color: #e74c3c; /* Rojo: Identidad de la escuela */
+    margin: 0 0 0.5rem 0;
+}
+
+.login-subtitle {
+    color: #777;
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: #3498db; /* Azul: Botón principal */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #2980b9;
+}
+
+.register-link {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+.register-link a {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

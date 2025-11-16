@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Notas - Alumnado</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <div class="alumnado-container">
+        <header class="main-header">
+            <div class="header-content">
+                <div class="header-logo-group">
+                    <img src="logo_colegio.png" alt="Logo Colegio" class="app-logo"> <h1 class="school-logo">Colegio Dr. Ernesto Guevara</h1>
+                </div>
+                <div class="user-info">
+                    <span id="userNameDisplay" style="margin-right: 15px; font-weight: bold;"></span> 
+                    <button class="logout-btn" id="logoutBtn">Cerrar Sesión</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="notes-upload-section">
+                <h2>Cargar Calificaciones</h2>
+                <form id="gradeForm"> 
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="studentSelect">Estudiante:</label>
+                            <select id="studentSelect" required>
+                                <option value="">Seleccione un estudiante</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="subjectSelect">Materia:</label>
+                            <select id="subjectSelect" required>
+                                <option value="">Seleccione una materia</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="quarterSelect">Cuatrimestre:</label>
+                            <select id="quarterSelect" required>
+                                <option value="">Seleccione el cuatrimestre</option>
+                                <option value="1">Primer Cuatrimestre</option>
+                                <option value="2">Segundo Cuatrimestre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="noteTypeSelect">Tipo de Nota:</label>
+                            <select id="noteTypeSelect" required>
+                                <option value="">Seleccione el tipo</option>
+                                <option value="P1">1ra Parcial</option>
+                                <option value="P2">2da Parcial</option>
+                                <option value="CF">Nota Final Cuatrimestre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="gradeInput">Calificación (1.0 - 10.0):</label>
+                            <input type="number" id="gradeInput" step="0.1" min="1" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            </div>
+
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">Guardar Calificación</button>
+                        <button type="button" class="clear-btn" id="clearFormBtn">Limpiar Formulario</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="notes-display-section">
+                <h2>Últimas Calificaciones Cargadas (Vista Detallada)</h2>
+                <div class="notes-table-container">
+                    <table class="notes-table">
+                        <thead>
+                            <tr>
+                                <th>Estudiante</th>
+                                <th>Materia</th>
+                                <th>Cuatrimestre</th>
+                                <th>1ra Parcial</th>
+                                <th>2da Parcial</th>
+                                <th>Nota Cuat.</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="currentGradesBody"> </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="alumnado.js"></script>
+</body>
+</html>

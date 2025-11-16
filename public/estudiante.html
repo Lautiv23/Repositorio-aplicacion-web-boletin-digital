@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletín Digital - Mis Notas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="main-header">
+            <div class="header-content">
+                <div class="header-logo-group">
+                    <img src="logo_colegio.png" alt="Logo Colegio" class="app-logo"> 
+                    <h1 class="school-logo">Colegio Dr. Ernesto Guevara</h1>
+                </div>
+                <div class="user-info">
+                    <span id="userNameDisplay" style="margin-right: 15px; font-weight: bold; color: white;"></span> 
+                    <button class="logout-btn" id="logoutBtn">Cerrar Sesión</button>
+                </div>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <section class="notes-section">
+                <h2>Historial de Calificaciones</h2>
+
+                <div class="filter-controls">
+                    <label for="subject-filter">Materia:</label>
+                    <select id="subject-filter">
+                        <option value="all">Todas</option>
+                        </select>
+                    
+                    <label for="quarter-filter">Cuatrimestre:</label>
+                    <select id="quarter-filter">
+                        <option value="all">Todos</option>
+                        <option value="q1">Primer Cuatrimestre</option> 
+                        <option value="q2">Segundo Cuatrimestre</option> 
+                    </select>
+                    <button class="apply-filter-btn" id="applyFilterBtn">Aplicar Filtro</button>
+                </div>
+
+                <div class="grades-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Materia</th>
+                                <th>Cuatrimestre</th>
+                                <th>1ra Parcial</th>
+                                <th>2da Parcial</th>
+                                <th class="final-grade">Nota Final Cuat.</th>
+                            </tr>
+                        </thead>
+                        <tbody id="gradesTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

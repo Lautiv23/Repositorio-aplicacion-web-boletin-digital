@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración</title>
+    <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header class="admin-header">
+            <div class="admin-header-content">
+                <div class="admin-logo-group">
+                    <img src="logo_colegio.png" alt="Logo Colegio" class="admin-logo"> <h1 class="admin-school-logo">Colegio Dr. Ernesto Guevara</h1>
+                </div>
+                <div class="admin-user-info">
+                    <span id="adminName" style="margin-right: 15px; font-weight: bold;"></span>
+                    <button class="admin-logout-btn" id="logoutBtn">Cerrar Sesión</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-main-content">
+            <section class="summary-cards">
+                <div class="card">
+                    <h3>Total Usuarios</h3>
+                    <p id="totalUsersCount">0</p>
+                </div>
+                <div class="card">
+                    <h3>Estudiantes</h3>
+                    <p id="studentCount">0</p>
+                </div>
+                <div class="card">
+                    <h3>Alumnado</h3>
+                    <p id="alumnadoCount">0</p>
+                </div>
+                <div class="card">
+                    <h3>Registros Pendientes</h3>
+                    <p id="pendingRegistrationsCount">0</p>
+                </div>
+            </section>
+
+            <section class="admin-user-management">
+                <h2>Gestión de Usuarios</h2>
+                <div class="admin-search-bar">
+                    <input type="text" id="userSearchInput" placeholder="Buscar por DNI, Nombre, Apellido o Email...">
+                </div>
+                <div class="admin-table-container">
+                    <table class="admin-users-table">
+                        <thead>
+                            <tr>
+                                <th>DNI</th>
+                                <th>Nombre Completo</th>
+                                <th>Email</th>
+                                <th>Curso</th>
+                                <th>Rol</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="editUserModal" class="modal" style="display: none;"> 
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Editar Usuario</h2>
+            <form id="editUserForm">
+                <input type="hidden" id="editUserId">
+                <div class="form-group">
+                    <label for="editDni">DNI:</label>
+                    <input type="text" id="editDni" required>
+                </div>
+                <div class="form-group">
+                    <label for="editNombre">Nombre:</label>
+                    <input type="text" id="editNombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="editApellido">Apellido:</label>
+                    <input type="text" id="editApellido" required>
+                </div>
+                <div class="form-group">
+                    <label for="editEmail">Email:</label>
+                    <input type="email" id="editEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="editCurso">Curso:</label>
+                    <input type="text" id="editCurso">
+                </div>
+                <div class="form-group">
+                    <label for="editRol">Rol:</label>
+                    <select id="editRol" required>
+                        <option value="estudiante">Estudiante</option>
+                        <option value="alumnado">Alumnado</option>
+                        <option value="administrador">Administrador</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="editEstado">Estado:</label>
+                    <select id="editEstado" required>
+                        <option value="aprobado">Aprobado</option>
+                        <option value="pendiente">Pendiente</option>
+                        <option value="rechazado">Rechazado</option>
+                    </select>
+                </div>
+                <button type="submit" class="save-changes-btn">Guardar Cambios</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

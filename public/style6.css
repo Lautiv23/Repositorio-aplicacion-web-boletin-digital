@@ -1,0 +1,171 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #eef2f7;
+}
+.main-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.main-header {
+    background: #e74c3c;
+    color: #fff;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.header-logo-group {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre el logo y el título */
+}
+
+/* Estilos para el logo en la página principal */
+.app-logo {
+    height: 60px; /* Tamaño del logo en la página principal */
+    width: auto;
+    border-radius: 50%;
+}
+
+.school-logo {
+    margin: 0;
+    font-size: 2em; /* Tamaño del título del colegio */
+    font-weight: 700;
+    color: white; /* Asegura que el título sea blanco */
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 1rem;
+}
+.access-btn {
+    border: 2px solid #fff;
+    color: #fff;
+    padding: .6rem 1.2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all .3s ease;
+}
+.access-btn:hover {
+    background: #fff;
+    color: #e74c3c;
+}
+.access-btn.secondary {
+    background: #f39c12;
+    border-color: #f39c12;
+}
+.access-btn.secondary:hover {
+    background: #e74c3c;
+    border-color: #e74c3c;
+}
+.main-content {
+    flex-grow: 1;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+.info-section {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+.info-section h2 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+}
+.info-section .intro-text {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.about-us-extended {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+.info-block {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+}
+.info-block.reverse {
+    flex-direction: row-reverse;
+}
+.info-text {
+    flex: 1;
+    line-height: 1.6;
+}
+.info-text h3 {
+    font-size: 1.6rem;
+    color: #e74c3c;
+    margin: 0;
+}
+.info-image {
+    width: 350px;
+    height: 220px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    flex-shrink: 0;
+    border-radius: 5px;
+}
+
+.vision-image {
+    background-image: url('img/https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPCH2BYZoUGeqz7CEyacvuPP0Zb8jGR6Qmcw&s-colegio.jpg'); 
+}
+
+.values-image {
+    background-image: url('img/https://www.radiofueguina.com/wp-content/uploads/2025/03/20%C2%B0-aniversario-del-colegio-provincial-dr.-ernesto-guevara.jpg-colegio.jpg'); 
+}
+.main-footer {
+    background: #2c3e50;
+    color: #fff;
+    padding: 1.5rem 1rem;
+    margin-top: auto;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.footer-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: .8rem;
+    color: #f39c12;
+}
+.footer-section p, .footer-section a {
+    margin: .4rem 0;
+    font-size: .85rem;
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+.footer-section a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+.copyright {
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid #34495e;
+    margin-top: 1.5rem;
+}
